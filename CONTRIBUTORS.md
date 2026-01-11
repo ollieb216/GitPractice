@@ -46,7 +46,7 @@ Melina Yang :
 
 Michael Maaseide : 
 
-Ollie Baccay : 
+Ollie Baccay : I play guitar and violin!
 
 Olya Almazova : 
 
